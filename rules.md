@@ -779,6 +779,7 @@ Kept in a shared bank. Players draw from and return to the bank.
 - **Modifier deck size:** 12 vs 24 cards per player — test both to determine which feels better.
 - **Sell Empire card for gold:** A future Empire card ability that lets players recoup gold when discarding cards, rather than just freeing a slot.
 - **Adjacency requirements on cards (todo for card design):** Some markers should require placement on tiles adjacent to specific terrain or borders (e.g. Harbor adjacent to ocean, Watchtower adjacent to another player's border). Extend existing terrain eligibility rules when designing new cards. Note: adjacency-based defense bonuses (e.g. Mountain Fort affecting adjacent regions) should be reserved for later-era cards — Era I markers should have simpler, self-contained effects.
+- **Map design: disputed terrain:** When maps are designed, certain region types should be placed only in highly disputed areas, so that no player can produce every resource and commodity safely in their own hinterland. Candidates: Desert (the only terrain for Glass) and Ancient Ruins (Wild).
 - **Printable boards and mats:** Design printable versions of the main board, market mat, and player mat for physical playtesting.
 - **Physical player pieces:** Settled — see Physical Components section.
 - **VP purchase cards (Era III):** Settled. One card per commodity type (Iron, Paper, Cloth, Glass). Holding the card gates the commodity → VP conversion. Rate: 2 commodities → 1 VP per activation (1 market action), once per turn per card.
