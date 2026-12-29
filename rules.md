@@ -306,9 +306,9 @@ Each region can hold **one infrastructure token** (any class) and **one producti
 | Academy (Science tier 3) | Hexagonal (region-sized), lilac | 1 MA + 7g (player mat) | +1 market action per turn while placed | Region is conquered |
 | University (Science tier 4A) | Hexagonal (region-sized), lilac | 1 MA + 9g (player mat) | Once per round: spend 1 MA to take any market card for free | Region is conquered |
 | Imperial Archive (Science tier 4B) | Hexagonal (region-sized), lilac | 1 MA + 9g (player mat) | Once in the game: spend 1 MA to draw 4 empire cards; replace up to 3 cards on your mat | Region is conquered |
-| Shrine (Wonders tier 1) | Hexagonal (region-sized), brown | 1 MA + 4g (player mat) | +1 VP immediately; conqueror takes VP and closes your tier 1 slot permanently | Region is conquered |
-| Temple (Wonders tier 2) | Hexagonal (region-sized), brown | 1 MA + 8g (player mat) | +2 VP immediately; conqueror takes VP and closes your tier 2 slot permanently | Region is conquered |
-| Palace (Wonders tier 3) | Hexagonal (region-sized), brown | 1 MA + 14g (player mat) | +3 VP immediately; conqueror takes VP and closes your tier 3 slot permanently | Region is conquered |
+| Shrine (Wonders tier 1) | Hexagonal (region-sized), brown | 1 MA + 4g (player mat) | +1 VP immediately; if conquered, you lose this VP and your tier 1 slot closes permanently (conqueror gains no VP) | Region is conquered |
+| Temple (Wonders tier 2) | Hexagonal (region-sized), brown | 1 MA + 8g (player mat) | +2 VP immediately; if conquered, you lose this VP and your tier 2 slot closes permanently (conqueror gains no VP) | Region is conquered |
+| Palace (Wonders tier 3) | Hexagonal (region-sized), brown | 1 MA + 14g (player mat) | +3 VP immediately; if conquered, you lose this VP and your tier 3 slot closes permanently (conqueror gains no VP) | Region is conquered |
 | Production | Square | Building track (production option) | Produces resources or commodities each round | Region is conquered (defender may move 1 before resolution) |
 | Advantage | Round | Staging Ground, Supreme Vanguard, Scouting Report, War of Attrition | Placed on *your* region: draw with advantage when attacking from it. Placed on an *enemy* region: draw with advantage when attacking into it. | Region is conquered or placing card is discarded |
 | Disadvantage | Round | Standing Guard, Fortified Perimeter | Attackers targeting this region draw with disadvantage | Region is conquered or placing card is discarded |
@@ -332,7 +332,7 @@ All placed tokens remain active simultaneously — placing tier 2 does not remov
 | 3    | 7g           | 14g         |
 | 4    | 9g           | —           |
 
-**Building track bonuses are permanent** — never lost even if the token is later conquered or destroyed.
+**Building track bonuses are permanent** — never lost even if the token is later conquered or destroyed. **Exception:** Wonder VP is lost when the Wonder is conquered (see Wonder Construction).
 
 **Token visual design:** Tokens that require a specific terrain type display that terrain's background art with building iconography layered on top. Tokens placeable on multiple terrain types display a pie-chart of eligible terrain icons — one wedge per valid terrain type.
 
@@ -390,8 +390,9 @@ To build a Wonder, spend 1 market action and the listed gold cost, then lift the
 *(Costs subject to playtesting.)*
 
 **Wonders and conquest:** When a region containing a Wonder token is conquered:
-- The **defending player** immediately loses VP equal to that Wonder's tier and that tier is **permanently closed** — they cannot build a Wonder of that tier again.
-- The **attacking player** immediately advances their own Wonder track one step and gains the VP for the tier just unlocked. If the attacker's track is already at tier 3, they gain +1 VP instead.
+- The **defending player** immediately loses the VP gained from that Wonder and that tier is **permanently closed** — they cannot build a Wonder of that tier again.
+- The **attacking player** gains no VP from the Wonder and does not advance their own Wonder track.
+- The Wonder token is destroyed.
 
 **Card rotation:** Rotate an Empire card upside down to indicate its era effect has been used. At each era transition, rotated cards are flipped back upright and era-limited cards are discarded (see Era Transition rules).
 
@@ -692,7 +693,7 @@ All infrastructure tokens are hex-shaped and cover a region tile when placed. Ea
 | University | Open catalogue — take any market card for free once per round | 4A | 3 | No |
 | Imperial Archive | Institutional memory — one-time full mat overhaul | 4B | 3 | No |
 
-**Wonders** — prestige monuments that score VP and can be looted by conquerors.
+**Wonders** — prestige monuments that score VP for their builder; the VP is lost if the Wonder is conquered.
 
 | Token | Name rationale | Tier | VP | Qty | Permanent? |
 |-------|---------------|------|-----|-----|------------|
