@@ -49,7 +49,7 @@ Most tracks have 4 tiers. The Wonders track has 3.
 | Military | +1 attack action/round *(locked)* | **Choice:** +3 gold OR Quarry (Stone/Mountain) OR Mine (Iron/Mountain) | **Choice:** +1 attack action/round OR Iron Forge (2× Iron/Mountain) | +2 VP *(locked)* |
 | Market | **Choice:** Farm (Food/Farmland) OR Loom (Cloth/Farmland) | +1 market action/round *(locked)* | **Choice:** +1 market action/round OR +3 gold OR Glassworks (Glass/Desert) | +2 VP *(locked)* |
 | Science | +1 Empire card slot *(locked)* | **Choice:** −2g on tokens OR Lumber Mill (Wood/Forest) OR Papyrus Workshop (Paper/Forest) | **Choice:** +1 Empire card slot OR Scriptorium (2× Paper/anywhere) | +2 VP *(locked)* |
-| Wonders | +1 VP *(locked)* (4g) | +2 VP *(locked)* (8g) | +3 VP *(locked)* (14g) | — |
+| Wonders | +1 VP *(locked)* (4g) | +2 VP *(locked)* (8g) | Throne: 2 VP, +1 VP per different opponent faced *(locked)* (14g) | — |
 | Misc | +1 attack action/round *(locked)* | +2 gold production *(locked)* | +1 attack action/round *(locked)* | +2 VP *(locked)* |
 
 *(Bonus values subject to playtesting.)*
@@ -308,7 +308,7 @@ Each region can hold **one infrastructure token** (any class) and **one producti
 | Imperial Archive (Science tier 4B) | Hexagonal (region-sized), lilac | 1 MA + 9g (player mat) | Once in the game: spend 1 MA to draw 4 empire cards; replace up to 3 cards on your mat | Region is conquered |
 | Shrine (Wonders tier 1) | Hexagonal (region-sized), brown | 1 MA + 4g (player mat) | +1 VP immediately; if conquered, you lose this VP and your tier 1 slot closes permanently (conqueror gains no VP) | Region is conquered |
 | Temple (Wonders tier 2) | Hexagonal (region-sized), brown | 1 MA + 8g (player mat) | +2 VP immediately; if conquered, you lose this VP and your tier 2 slot closes permanently (conqueror gains no VP) | Region is conquered |
-| Palace (Wonders tier 3) | Hexagonal (region-sized), brown | 1 MA + 14g (player mat) | +3 VP immediately; if conquered, you lose this VP and your tier 3 slot closes permanently (conqueror gains no VP) | Region is conquered |
+| Throne (Wonders tier 3) | Hexagonal (region-sized), brown | 1 MA + 14g (player mat) | 2 VP, +1 VP per different opponent controlling a faced region (directional, updated live; see Wonder Construction); if conquered, you lose this VP and your tier 3 slot closes permanently (conqueror gains no VP) | Region is conquered |
 | Production | Square | Building track (production option) | Produces resources or commodities each round | Region is conquered (defender may move 1 before resolution) |
 | Advantage | Round | Staging Ground, Supreme Vanguard, Scouting Report, War of Attrition | Placed on *your* region: draw with advantage when attacking from it. Placed on an *enemy* region: draw with advantage when attacking into it. | Region is conquered or placing card is discarded |
 | Disadvantage | Round | Standing Guard, Fortified Perimeter | Attackers targeting this region draw with disadvantage | Region is conquered or placing card is discarded |
@@ -385,12 +385,14 @@ To build a Wonder, spend 1 market action and the listed gold cost, then lift the
 |------|-----------|-----------|
 | 1    | 4 gold    | +1 VP     |
 | 2    | 8 gold    | +2 VP     |
-| 3    | 14 gold   | +3 VP     |
+| 3 (Throne) | 14 gold | 2 VP, +1 VP per different opponent faced |
 
 *(Costs subject to playtesting.)*
 
+**Throne (tier 3):** Choose a facing when you place it. The Throne faces three adjacent regions: the one in front and the one on either side of it. It is worth 2 VP, +1 VP for each different opponent who controls at least one of those regions (maximum 5 VP). Update this VP immediately when control changes. The facing cannot be changed.
+
 **Wonders and conquest:** When a region containing a Wonder token is conquered:
-- The **defending player** immediately loses the VP gained from that Wonder and that tier is **permanently closed** — they cannot build a Wonder of that tier again.
+- The **defending player** immediately loses the VP that Wonder is currently worth and that tier is **permanently closed** — they cannot build a Wonder of that tier again.
 - The **attacking player** gains no VP from the Wonder and does not advance their own Wonder track.
 - The Wonder token is destroyed.
 
@@ -699,7 +701,7 @@ All infrastructure tokens are hex-shaped and cover a region tile when placed. Ea
 |-------|---------------|------|-----|-----|------------|
 | Shrine | Modest monument — earliest Wonder, modest VP | 1 | +1 | 5 | No |
 | Temple | Major religious edifice — significant investment, significant VP | 2 | +2 | 5 | No |
-| Palace | Grand seat of power — pinnacle Wonder, highest VP | 3 | +3 | 5 | No |
+| Throne | Grand seat of power — directional; worth more when facing rival empires | 3 | 2, +1 per different opponent faced | 5 | No |
 
 #### Production Markers (Square, Smaller)
 
