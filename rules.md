@@ -699,9 +699,9 @@ All infrastructure tokens are hex-shaped and cover a region tile when placed. Ea
 
 | Token | Name rationale | Tier | VP | Qty | Permanent? |
 |-------|---------------|------|-----|-----|------------|
-| Shrine | Modest monument — earliest Wonder, modest VP | 1 | +1 | 5 | No |
-| Temple | Major religious edifice — significant investment, significant VP | 2 | +2 | 5 | No |
-| Throne | Grand seat of power — directional; worth more when facing rival empires | 3 | 2, +1 per different opponent faced | 5 | No |
+| Shrine | Modest monument — earliest Wonder, modest VP | 1 | +1 | 5 | Yes |
+| Temple | Major religious edifice — significant investment, significant VP | 2 | +2 | 5 | Yes |
+| Throne | Grand seat of power — directional; worth more when facing rival empires | 3 | 2, +1 per different opponent faced | 5 | Yes |
 
 #### Production Markers (Square, Smaller)
 
