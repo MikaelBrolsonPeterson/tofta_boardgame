@@ -16,7 +16,7 @@ You are two competing beehives in a park called Bulltofta. You race for claiming
 
 ### General
 
-The game is played across 3 Eras. Each era ends when the first player reaches a VP threshold — the era advances at the close of the round in which the threshold is crossed. Each player has **1 attack action and 1 market action per round** as their permanent base — this does not scale with era. Additional actions can be acquired through the Military and Market building tracks (tier 1 and tier 3 each grant +1 action/round) or by purchasing and assigning Empire cards to your Empire.
+The game is played across 3 Eras. Each era ends when the first player reaches a VP threshold — the era advances at the close of the round in which the threshold is crossed. Each player has **1 attack action and 1 market action per round** as their permanent base — this does not scale with era. Permanent extra attack actions come from the Military building track (tier 1, and optionally tier 3). Permanent extra market actions come **only** from the Market building track (tier 2, and optionally tier 3), for a maximum of 3 market actions per round. Some Empire cards grant one-time extra actions or let you spend one action type as the other.
 
 ### Starting State
 
@@ -141,7 +141,7 @@ When the round ends each player:
 |-----|-----------|--------------|
 | I   | First player reaches 5 VP | Remove unpurchased Era I cards; populate market with Era II cards; recalculate gold production |
 | II  | First player reaches 9 VP | Remove unpurchased Era II cards; populate market with Era III cards; recalculate gold production |
-| III | First player reaches 12 VP | Game ends; full scoring |
+| III | First player reaches 12 VP | Game ends; most VP wins |
 
 *(VP thresholds subject to playtesting.)*
 
@@ -151,7 +151,9 @@ Resources accumulate on their producing regions and persist across era transitio
 
 The primary end condition is a player reaching 12 VP — the game ends at the close of that round. The game can also end mid-era via Capitol capture.
 
-**Capitol Capture:** When a player captures an opponent's Capitol, the current round plays out to its end as normal — all remaining players still take their turns. Any player whose turn comes after the capture may attempt to recapture the Capitol. If the Capitol is still captured when the round ends, the game ends immediately and full scoring begins. The player who captured the Capitol gains **+3 VP**.
+**Capitol Capture:** When a player captures an opponent's Capitol, the current round plays out to its end as normal — all remaining players still take their turns. Any player whose turn comes after the capture may attempt to recapture the Capitol. If the Capitol is still captured when the round ends, the game ends immediately.
+
+The player who captures an opponent's Capitol gains **+3 VP** immediately, and loses them immediately if the Capitol is recaptured.
 
 If the Capitol is recaptured before the round ends, the game continues normally.
 
@@ -304,10 +306,10 @@ Each region can hold **one infrastructure token** (any class) and **one producti
 | Grand Bazaar (Market tier 3 alt) | Hexagonal (region-sized), green | 1 MA + 7g (player mat) | One-time: 2 gold per unique adjacent enemy terrain type (1 MA); rotate to exhaust. Border region only. | Region is conquered |
 | Canal — Cross (Market tier 3 alt) | Hexagonal (region-sized), green, 4 active sides | 1 MA + 7g (player mat) | Region gains sea status; joins sea bodies touching the four active sides; earns +1 gp per connected sea tile | Region is conquered |
 | Trade Emporium (Market tier 4) | Hexagonal (region-sized), green | 1 MA + 9g (player mat) | Transaction: 2 resources → 1 commodity, or 2 commodities → 1 commodity (1 MA, once/round). Sea-adjacent: +2 gold production per connected sea tile | Region is conquered |
-| Counting House (Science tier 1) | Hexagonal (region-sized), lilac | 1 MA + 3g (player mat) | +1 market action per turn while placed | Region is conquered |
+| Counting House (Science tier 1) | Hexagonal (region-sized), lilac | 1 MA + 3g (player mat) | *To be designed* (no token effect yet) | Region is conquered |
 | Library (Science tier 2A) | Hexagonal (region-sized), lilac | 1 MA + 5g (player mat) | Once per round: spend 1 MA to take a market card costing ≤4g for free (pay only the excess above 4g) | Region is conquered |
 | Guild Hall (Science tier 2B) | Hexagonal (region-sized), lilac | 1 MA + 5g (player mat) | All your card purchases cost 2g less (minimum 0g) | Region is conquered |
-| Academy (Science tier 3) | Hexagonal (region-sized), lilac | 1 MA + 7g (player mat) | +1 market action per turn while placed | Region is conquered |
+| Academy (Science tier 3) | Hexagonal (region-sized), lilac | 1 MA + 7g (player mat) | *To be designed* (no token effect yet) | Region is conquered |
 | University (Science tier 4A) | Hexagonal (region-sized), lilac | 1 MA + 9g (player mat) | Once per round: spend 1 MA to take any market card for free | Region is conquered |
 | Imperial Archive (Science tier 4B) | Hexagonal (region-sized), lilac | 1 MA + 9g (player mat) | Once in the game: spend 1 MA to draw 4 empire cards; replace up to 3 cards on your mat | Region is conquered |
 | Shrine (Wonders tier 1) | Hexagonal (region-sized), brown | 1 MA + 4g (player mat) | +1 VP immediately; if conquered, you lose this VP and your tier 1 slot closes permanently (conqueror gains no VP) | Not removed by conquest |
@@ -368,14 +370,14 @@ A sea body touching a Canal's *inactive* side is not connected through it.
 
 **Grand Bazaar (tier 3 border alternative):** Placed on a border region instead of the standard tier 3 transaction token. One-time activation: spend 1 market action, count the unique terrain types among adjacent regions controlled by other players, and gain 2 gold per unique type. Rotate the token 90° after activation to show it is exhausted — it remains on the region for building track purposes but cannot be activated again. If Privateers targets this region before activation, the raiding player activates it instead, gaining the gold.
 
-**Science class tokens** enhance market access through action bonuses and discounted or free card acquisitions. Tiers 1 and 3 provide permanent action bonuses while placed. Tiers 2 and 4 each offer two alternative tokens — choose one when building that tier. All tier 2 and tier 4 Science token effects are always-on passives.
+**Science class tokens** enhance market access through discounted or free card acquisitions. They never grant market actions. The tier 1 and 3 token effects are to be designed. Tiers 2 and 4 each offer two alternative tokens — choose one when building that tier. All tier 2 and tier 4 Science token effects are always-on passives.
 
 | Tier | Token | Placement | Effect |
 |------|-------|-----------|--------|
-| 1 | Counting House | Anywhere | +1 market action per turn (permanent while placed). |
+| 1 | Counting House | Anywhere | *To be designed* (no token effect yet). |
 | 2A | Library | Anywhere | Once per round: spend 1 market action to take a market card costing ≤4g for free; if it costs more, pay only the excess above 4g. |
 | 2B | Guild Hall | Anywhere | All your card purchases cost 2g less (minimum 0g). |
-| 3 | Academy | Anywhere | +1 market action per turn (permanent while placed). |
+| 3 | Academy | Anywhere | *To be designed* (no token effect yet). |
 | 4A | University | Anywhere | Once per round: spend 1 market action to take any market card for free (no gold cost, regardless of price). |
 | 4B | Imperial Archive | Anywhere | Once in the game: spend 1 market action to draw 4 empire cards. You may replace up to 3 cards currently on your mat with drawn cards; replaced cards and unchosen drawn cards are discarded. |
 
@@ -696,10 +698,10 @@ All infrastructure tokens are hex-shaped and cover a region tile when placed. Ea
 
 | Token | Name rationale | Tier | Qty | Permanent? |
 |-------|---------------|------|-----|------------|
-| Counting House | Bureaucratic base — generates one extra market action each turn | 1 | 8 | No |
+| Counting House | Bureaucratic base — effect to be designed | 1 | 8 | No |
 | Library | Curated access — lets you cherry-pick cheap cards for free once per round | 2A | 4 | No |
 | Guild Hall | Bulk discount — cuts the gold cost of every card you buy | 2B | 4 | No |
-| Academy | Higher learning — generates one extra market action each turn | 3 | 6 | No |
+| Academy | Higher learning — effect to be designed | 3 | 6 | No |
 | University | Open catalogue — take any market card for free once per round | 4A | 3 | No |
 | Imperial Archive | Institutional memory — one-time full mat overhaul | 4B | 3 | No |
 
@@ -785,6 +787,7 @@ Kept in a shared bank. Players draw from and return to the bank.
 - **Adjacency requirements on cards (todo for card design):** Some markers should require placement on tiles adjacent to specific terrain or borders (e.g. Harbor adjacent to ocean, Watchtower adjacent to another player's border). Extend existing terrain eligibility rules when designing new cards. Note: adjacency-based defense bonuses (e.g. Mountain Fort affecting adjacent regions) should be reserved for later-era cards — Era I markers should have simpler, self-contained effects.
 - **Map design: disputed terrain:** When maps are designed, certain region types should be placed only in highly disputed areas, so that no player can produce every resource and commodity safely in their own hinterland. Candidates: Desert (the only terrain for Glass) and Ancient Ruins (Wild).
 - **Printable boards and mats:** Design printable versions of the main board, market mat, and player mat for physical playtesting.
+- **Counting House and Academy effects:** Open. Science tokens no longer grant market actions, so these two tokens need new effects.
 - **Marking who built a Wonder:** Open. The builder must be identifiable, since only they score the Wonder. One option: a space on the token for a small square player marker.
 - **Physical player pieces:** Settled — see Physical Components section.
 - **VP purchase cards (Era III):** Settled. One card per commodity type (Iron, Paper, Cloth, Glass). Holding the card gates the commodity → VP conversion. Rate: 2 commodities → 1 VP per activation (1 market action), once per turn per card.
