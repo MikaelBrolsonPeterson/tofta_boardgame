@@ -36,7 +36,7 @@ Each player has their own empire mat with two independent tracking systems:
 
 You may not purchase an Empire card unless you already have a free slot on your mat. To make room, spend 1 market action to discard a card first, then spend a second market action to buy the new one. A freed slot does not need to be filled immediately.
 
-**Class building tracks:** Each player mat has a building track per class. Each tier slot holds a physical building hex tile, which sits on top of the bonus printed beneath it. To purchase a building, spend 1 market action and the tile's printed gold cost, then lift the tile from the mat and place it on a valid region of the main map. The bonus beneath the now-empty slot is immediately active. All tier bonuses are visible to all players at all times. Any production building must be placed on a region the player controls of the correct terrain type: Farm and Loom on Farmland; Quarry, Mine, and Iron Forge on Mountain; Lumber Mill and Papyrus Workshop on Forest; Glassworks on Desert; Scriptorium on any terrain.
+**Class building tracks:** Each player mat has a building track for each of the four token classes: Military, Market, Science, and Wonders. Misc is a card-only class and has no building track. Each tier slot holds a physical building hex tile, which sits on top of the bonus printed beneath it. To purchase a building, spend 1 market action and the tile's printed gold cost, then lift the tile from the mat and place it on a valid region of the main map. The bonus beneath the now-empty slot is immediately active. All tier bonuses are visible to all players at all times. Any production building must be placed on a region the player controls of the correct terrain type: Farm and Loom on Farmland; Quarry, Mine, and Iron Forge on Mountain; Lumber Mill and Papyrus Workshop on Forest; Glassworks on Desert; Scriptorium on any terrain.
 
 Ordering is enforced by the layout: a tier's tile cannot be lifted until the preceding tier's tile is already gone.
 
@@ -50,7 +50,6 @@ Most tracks have 4 tiers. The Wonders track has 3.
 | Market | **Choice:** Farm (Food/Farmland) OR Loom (Cloth/Farmland) | +1 market action/round *(locked)* | **Choice:** +1 market action/round OR +3 gold OR Glassworks (Glass/Desert) | +2 VP *(locked)* |
 | Science | +1 Empire card slot *(locked)* | **Choice:** −2g on tokens OR Lumber Mill (Wood/Forest) OR Papyrus Workshop (Paper/Forest) | **Choice:** +1 Empire card slot OR Scriptorium (2× Paper/anywhere) | +2 VP *(locked)* |
 | Wonders | +1 VP *(locked)* (4g) | +2 VP *(locked)* (8g) | Throne: 2 VP, +1 VP per different opponent faced *(locked)* (14g) | — |
-| Misc | +1 attack action/round *(locked)* | +2 gold production *(locked)* | +1 attack action/round *(locked)* | +2 VP *(locked)* |
 
 *(Bonus values subject to playtesting.)*
 
@@ -180,9 +179,7 @@ Ties: the current holder retains the token on a tie — the challenger must stri
 
 #### Final Scoring
 
-All VP is tracked live on each player's VP track throughout the game — Wonders, Awards, Milestones, building track tier 4, action cards, and Martyrdom are all applied immediately when earned. When the game ends (12 VP threshold or Capitol capture), only one additional scoring step occurs:
-
-- **Frontier Monuments** bonus VP (if the card is held): +1 VP per Wonder you control that was built by another player.
+All VP is scored immediately and tracked live on each player's VP track throughout the game. There is no additional scoring step at the end: when the game ends (12 VP threshold or Capitol capture), the VP tracks show the final scores.
 
 Regions do not score VP.
 
@@ -641,7 +638,7 @@ The five player colors avoid red/green pairing (the most common colorblind confu
 | Component | Qty | Notes |
 |-----------|-----|-------|
 | Game board | 1 | Hex tile map; terrain printed or assembled from tiles |
-| Player mat | 5 | Tracks: gold production dial, building tracks (5 classes), empire card slots (3 base + 2 unlockable), resources/commodities |
+| Player mat | 5 | Tracks: gold production dial, building tracks (4 classes: Military, Market, Science, Wonders), empire card slots (3 base + 2 unlockable), resources/commodities |
 | Market mat | 1 | Shared; 5 card slots, Award track (5 funded/unfunded), Milestone track (4) |
 | VP track | 1 | Linear 0–12; era markers at 5 and 9; shared by all players |
 
@@ -780,6 +777,7 @@ Kept in a shared bank. Players draw from and return to the bank.
 - **Sell Empire card for gold:** A future Empire card ability that lets players recoup gold when discarding cards, rather than just freeing a slot.
 - **Adjacency requirements on cards (todo for card design):** Some markers should require placement on tiles adjacent to specific terrain or borders (e.g. Harbor adjacent to ocean, Watchtower adjacent to another player's border). Extend existing terrain eligibility rules when designing new cards. Note: adjacency-based defense bonuses (e.g. Mountain Fort affecting adjacent regions) should be reserved for later-era cards — Era I markers should have simpler, self-contained effects.
 - **Printable boards and mats:** Design printable versions of the main board, market mat, and player mat for physical playtesting.
+- **Marking who built a Wonder:** Open. The builder must be identifiable, since only they score the Wonder. One option: a space on the token for a small square player marker.
 - **Physical player pieces:** Settled — see Physical Components section.
 - **VP purchase cards (Era III):** Settled. One card per commodity type (Iron, Paper, Cloth, Glass). Holding the card gates the commodity → VP conversion. Rate: 2 commodities → 1 VP per activation (1 market action), once per turn per card.
 - **Card table audit:** All existing cards are remnants of the old placement system. Each card needs review against the new action-cost-explicit format and the card-gated economy. Many will need revision or retirement.
@@ -891,7 +889,7 @@ Wonders have no Empire cards. They are built directly as tokens — see Wonder C
 | Martyrdom | III | 8 gold OR 1 cloth + 1 paper | — | Each time an opponent conquers one of your regions while this card is on your mat, gain +1 VP. |
 | Inquisition | III | 8 gold OR 1 iron + 1 paper | — | Once per era: remove any 1 card from the market (that slot refills immediately). Gain gold equal to half that card's gold cost, rounded down. |
 | Condottieri | III | 9 gold OR 1 iron + 1 paper | — | Once per turn, you may spend 1 market action as an attack action. |
-| Frontier Monuments | III | 8 gold OR 1 iron + 1 paper | — | At end of game: gain +1 VP for each Wonder you control that was built by another player. |
+| Frontier Monuments | III | 8 gold OR 1 iron + 1 paper | — | Worth +1 VP for each Wonder you control that was built by another player. Update this VP immediately when control changes; lose it if this card leaves your mat. |
 | Spymaster | II | 7 gold OR 1 paper + 1 iron | — | Once per round: choose one opponent. Look at the top 3 cards of their modifier deck and rearrange them in any order. |
 
 ### Action Cards (execute on purchase, then trash)
