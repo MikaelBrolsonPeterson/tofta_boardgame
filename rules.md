@@ -120,7 +120,7 @@ A player performs their actions in any order.
 |------|-------------|
 | Market action | Costs a Market action. Uses: buy any Empire card from the market (pay its cost; you must already have a free slot — see Active card slots); discard an Empire card from your mat (frees a slot; auto-discards from card effects or era expiry do not cost a market action); buy an Action card from the market (executes immediately and is trashed); purchase and place a building tile from your player mat (pay the tier's gold cost, lift the tile from its slot, place it on an eligible region — the bonus beneath the now-empty slot is immediately active); activate a Market token transaction (spend resources per the token's tier rate, once per token per round); bank conversion (4 identical resources → 1 resource of any type, or 3 identical commodities → 1 commodity of any type); Draft (3 gold, draw 2 modifier cards keep 1); Cull (3 gold, remove 1 of 3 modifier cards permanently); fund an Award (3 gold). VP purchase requires a specific Empire card. |
 | Attack action | Perform an attack on a region adjacent to a region you control. Costs an Attack action and initiates a comparison of strength. |
-| Abandon region | Free action. Can be performed any number of times per turn. The region immediately becomes independent (reverts to the independent state deck for defense). All infrastructure tokens except permanent military tokens are destroyed. Permanent military tokens (Naval Bastion, Fortress) remain on the region — the next player to conquer it inherits them. Gold production updates immediately — abandoning a region in the middle of your empire may isolate other tiles, reducing their gold production contribution to 0. |
+| Abandon region | Free action. Can be performed any number of times per turn. The region immediately becomes independent (reverts to the independent state deck for defense). All infrastructure tokens except permanent military tokens and Wonders are destroyed. Wonder tokens stay on the region; if you abandon a Wonder you built, you lose its VP until you retake the region. Permanent military tokens (Naval Bastion, Fortress) remain on the region — the next player to conquer it inherits them. Gold production updates immediately — abandoning a region in the middle of your empire may isolate other tiles, reducing their gold production contribution to 0. |
 | Discard Empire card | Costs 1 market action. Discard an Empire card from your mat to free a slot. Any associated buildings and ongoing effects end immediately; one-time effects already fired persist. Auto-discards (era-expiry icons, held-and-triggered cards firing) do not cost a market action. |
 
 ### End of Round
@@ -182,7 +182,7 @@ Ties: the current holder retains the token on a tie — the challenger must stri
 
 All VP is tracked live on each player's VP track throughout the game — Wonders, Awards, Milestones, building track tier 4, action cards, and Martyrdom are all applied immediately when earned. When the game ends (12 VP threshold or Capitol capture), only one additional scoring step occurs:
 
-- **Frontier Monuments** bonus VP (if the card is held): +1 VP per Wonder region you control bordering another player.
+- **Frontier Monuments** bonus VP (if the card is held): +1 VP per Wonder you control that was built by another player.
 
 Regions do not score VP.
 
@@ -332,7 +332,7 @@ All placed tokens remain active simultaneously — placing tier 2 does not remov
 | 3    | 7g           | 14g         |
 | 4    | 9g           | —           |
 
-**Building track bonuses are permanent** — never lost even if the token is later conquered or destroyed. **Exception:** Wonder VP is lost when the Wonder is conquered (see Wonder Construction).
+**Building track bonuses are permanent** — never lost even if the token is later conquered or destroyed. **Exception:** Wonder VP is lost while the builder does not control the Wonder (see Wonder Construction).
 
 **Token visual design:** Tokens that require a specific terrain type display that terrain's background art with building iconography layered on top. Tokens placeable on multiple terrain types display a pie-chart of eligible terrain icons — one wedge per valid terrain type.
 
@@ -395,6 +395,10 @@ To build a Wonder, spend 1 market action and the listed gold cost, then lift the
 - The **defending player** immediately loses the VP that Wonder is currently worth and that tier is **permanently closed** — they cannot build a Wonder of that tier again.
 - The **attacking player** gains no VP from the Wonder and does not advance their own Wonder track.
 - The Wonder token stays on the region and still occupies its infrastructure slot.
+
+**Abandoning a Wonder:** The Wonder token stays on the region. If you built it, you lose the VP it is currently worth. Its tier stays used — you cannot build another Wonder of that tier.
+
+**Retaking a Wonder:** Only the player who built a Wonder scores its VP. Whenever that player regains control of its region, they immediately regain the VP the Wonder is currently worth. The tier stays closed for new builds.
 
 **Card rotation:** Rotate an Empire card upside down to indicate its era effect has been used. At each era transition, rotated cards are flipped back upright and era-limited cards are discarded (see Era Transition rules).
 
@@ -695,7 +699,7 @@ All infrastructure tokens are hex-shaped and cover a region tile when placed. Ea
 | University | Open catalogue — take any market card for free once per round | 4A | 3 | No |
 | Imperial Archive | Institutional memory — one-time full mat overhaul | 4B | 3 | No |
 
-**Wonders** — prestige monuments that score VP for their builder; the VP is lost if the Wonder is conquered.
+**Wonders** — prestige monuments that score VP for their builder; the VP is lost while the builder does not control the Wonder.
 
 | Token | Name rationale | Tier | VP | Qty | Permanent? |
 |-------|---------------|------|-----|-----|------------|
@@ -887,7 +891,7 @@ Wonders have no Empire cards. They are built directly as tokens — see Wonder C
 | Martyrdom | III | 8 gold OR 1 cloth + 1 paper | — | Each time an opponent conquers one of your regions while this card is on your mat, gain +1 VP. |
 | Inquisition | III | 8 gold OR 1 iron + 1 paper | — | Once per era: remove any 1 card from the market (that slot refills immediately). Gain gold equal to half that card's gold cost, rounded down. |
 | Condottieri | III | 9 gold OR 1 iron + 1 paper | — | Once per turn, you may spend 1 market action as an attack action. |
-| Frontier Monuments | III | 8 gold OR 1 iron + 1 paper | — | At end of game: gain +1 VP for each Wonder region you control that borders at least one region controlled by another player. |
+| Frontier Monuments | III | 8 gold OR 1 iron + 1 paper | — | At end of game: gain +1 VP for each Wonder you control that was built by another player. |
 | Spymaster | II | 7 gold OR 1 paper + 1 iron | — | Once per round: choose one opponent. Look at the top 3 cards of their modifier deck and rearrange them in any order. |
 
 ### Action Cards (execute on purchase, then trash)
